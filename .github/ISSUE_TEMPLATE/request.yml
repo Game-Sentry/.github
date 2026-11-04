@@ -1,0 +1,14 @@
+name: Improvement
+description: Make something that already exists better
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes: {label: The problem, description: Who is stuck and why}
+    validations: {required: true}
+  - type: textarea
+    id: idea
+    attributes: {label: The idea}
+  - type: textarea
+    id: done
+    attributes: {label: Done when, description: One line that is true when this is finished}

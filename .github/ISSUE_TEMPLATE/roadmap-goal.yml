@@ -1,0 +1,20 @@
+name: Roadmap goal
+description: A goal with steps for the roadmap board
+labels: ["roadmap", "type: goal"]
+body:
+  - type: dropdown
+    id: stage
+    attributes: {label: Stage, options: ["1 · Clean house", "2 · First 10 communities", "3 · Get paid", "4 · Grow", "5 · Expand", "6 · Scale up"]}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: Why, description: One or two plain sentences}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps, value: "- [ ] \n- [ ] \n- [ ] "}
+    validations: {required: true}
+  - type: input
+    id: done
+    attributes: {label: Done when}
+    validations: {required: true}
