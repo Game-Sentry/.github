@@ -26,6 +26,18 @@
 
 Rust has the deepest integration today, with a free plugin for live stats, logs and the map. Free plan available.
 
+<table>
+  <tr>
+    <td width="50%"><img src="console.jpg" alt="Web RCON console with live chat and kill feed"><br><sub>Console and chat, live</sub></td>
+    <td width="50%"><img src="live-map.jpg" alt="Live map with players and monuments"><br><sub>Live map</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="player-profile.jpg" alt="Player profile with signals, notes and staff verdict"><br><sub>Player profiles with evidence</sub></td>
+    <td width="50%"><img src="server-browser.jpg" alt="Public server browser across 60+ games"><br><sub>Public server browser</sub></td>
+  </tr>
+</table>
+<p align="center"><sub>Screenshots from the <a href="https://gamesentry.gg">demo</a>: simulated data.</sub></p>
+
 ### For players
 
 A [public server browser](https://gamesentry.gg/servers) for 60+ games with live player counts, wipe times, uptime and rankings: find servers that just wiped, fit your group size or are close to you.
